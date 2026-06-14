@@ -1,0 +1,6 @@
+{
+  "name": "Smart Agriculture IoT System",
+  "description": "An interactive, educational IoT platform and simulation hub for smart agriculture, showcasing real-time sensor analytics, automated relay logic, and cloud architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
